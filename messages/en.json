@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "siteName": "Cominde",
+    "title": "Cominde — Digital Agency & Software Studio | Cairo",
+    "description": "Cominde is a design and development agency in Cairo, Egypt building software products, brands, and digital experiences. Partners include Fixer and Vezeeta. We shape the future of tech.",
+    "keywords": "Cominde, digital agency Cairo, software development Egypt, design agency, product design, web development Cairo, Fixer, Vezeeta, tech studio",
+    "pages": {
+      "about": {
+        "title": "About Cominde — Design & Engineering Agency",
+        "description": "Learn about Cominde, a Cairo-based global design and development agency crafting products, brands, and digital systems.",
+        "keywords": "about Cominde, design agency Cairo, software studio Egypt, product engineering"
+      },
+      "products": {
+        "title": "Products — Software by Cominde",
+        "description": "Explore software products designed and built by Cominde — tools crafted for speed, clarity, and real-world use.",
+        "keywords": "Cominde products, software tools, SaaS, product studio"
+      },
+      "clients": {
+        "title": "Clients — Fixer, Vezeeta & Partners",
+        "description": "Case studies from Cominde partnerships, including Fixer (Cairo auto service) and Vezeeta — design and engineering shipped together.",
+        "keywords": "Cominde clients, Fixer app, Vezeeta, Cairo tech agency case studies"
+      },
+      "contact": {
+        "title": "Contact Cominde — Start a Project",
+        "description": "Contact Cominde to start a design or software project. Reach us at hello@cominde.org — Cairo and worldwide.",
+        "keywords": "contact Cominde, hire digital agency Cairo, software project Egypt"
+      },
+      "privacy": {
+        "title": "Privacy Policy — Cominde",
+        "description": "How Cominde collects, uses, and protects information on cominde.org, including contact messages, analytics, and advertising.",
+        "keywords": "Cominde privacy policy, cominde.org privacy"
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "clients": "Clients",
+    "contact": "Contact"
+  },
+  "footer": {
+    "tagline": "Global design & development agency.",
+    "rights": "All rights reserved.",
+    "email": "hello@cominde.org",
+    "privacy": "Privacy"
+  },
+  "home": {
+    "brand": "Cominde",
+    "headline": "We shape the future of tech",
+    "subline": "A global design and development agency building products that endure.",
+    "cta": "Start a project",
+    "chapterAbout": "About",
+    "chapterAboutBody": "We partner with ambitious teams to design, engineer, and ship digital products with clarity and craft.",
+    "chapterProducts": "Products",
+    "chapterProductsBody": "Tools we build and own — crafted for speed, clarity, and real-world use.",
+    "chapterClients": "Clients",
+    "chapterClientsBody": "Case studies from partnerships where design and engineering move as one.",
+    "chapterCta": "Let’s build",
+    "chapterCtaBody": "Tell us what you’re shaping. We’ll help you ship it.",
+    "viewProducts": "View products",
+    "viewClients": "View clients",
+    "scrollHint": "Scroll"
+  },
+  "about": {
+    "title": "About Cominde",
+    "lead": "We are a global design and development agency. We shape brands, products, and systems for teams who care about craft.",
+    "body": "From early concepts to production software, Cominde blends strategy, design, and engineering into one continuous practice. Our work spans consumer apps, platforms, and brand experiences — always with a bias toward clarity, performance, and longevity.",
+    "servicesTitle": "What we do",
+    "services": [
+      "Product design & UX",
+      "Full-stack development",
+      "Brand systems",
+      "3D & motion experiences",
+      "Technical strategy"
+    ]
+  },
+  "products": {
+    "title": "Products",
+    "lead": "Software we design, build, and own.",
+    "empty": "Products coming soon.",
+    "visit": "Visit",
+    "play": "Google Play",
+    "website": "Website",
+    "appStore": "App Store",
+    "appStoreComingSoon": "App Store — Coming soon",
+    "comingSoon": "Coming soon"
+  },
+  "clients": {
+    "title": "Clients",
+    "lead": "Partnerships where we ship with you.",
+    "empty": "Case studies coming soon.",
+    "visit": "Visit project",
+    "play": "Google Play",
+    "website": "Website",
+    "appStore": "App Store",
+    "appStoreComingSoon": "App Store — Coming soon",
+    "internal": "Internal project"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Share a few details — we’ll reply from hello@cominde.org.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent. We’ll be in touch soon.",
+    "error": "Something went wrong. Please try again or email hello@cominde.org."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lead": "This policy explains what Cominde collects on cominde.org and how we use it.",
+    "updated": "Last updated: 30 September 2026",
+    "sections": [
+      {
+        "heading": "Who we are",
+        "body": "Cominde is a design and development studio based in Cairo, Egypt. This website is https://cominde.org. For privacy questions, email hello@cominde.org."
+      },
+      {
+        "heading": "Information we collect",
+        "body": "If you use the contact form, we store your name, email address, message, and the language of the page you sent it from so we can reply. We also record basic site analytics: pages viewed, approximate time on site, and actions such as clicks on product or client links. We do not ask you to create an account on this website."
+      },
+      {
+        "heading": "Advertising",
+        "body": "We use Google AdSense to show ads. Google and its partners may use cookies to serve and measure ads based on your visits to this and other sites. You can control personalized ads at https://adssettings.google.com and read how Google uses data at https://policies.google.com/technologies/ads."
+      },
+      {
+        "heading": "How we use information",
+        "body": "We use contact details only to respond to your inquiry. We use analytics to understand which pages help visitors and to improve the site. We do not sell personal information."
+      },
+      {
+        "heading": "Who we share it with",
+        "body": "Contact messages are stored with our database provider (Supabase) and emailed through Resend. The site is hosted on Vercel. Advertising is served by Google. These providers process data only to run those services."
+      },
+      {
+        "heading": "Your choices",
+        "body": "You can email hello@cominde.org to ask what contact information we hold or to request deletion. You can block or delete cookies in your browser, and you can opt out of personalized Google ads in Ad Settings."
+      }
+    ]
+  },
+  "admin": {
+    "title": "Admin",
+    "login": "Sign in",
+    "logout": "Sign out",
+    "products": "Products",
+    "clients": "Clients",
+    "analytics": "Analytics",
+    "unauthorized": "You are not authorized to access this area."
+  }
+}

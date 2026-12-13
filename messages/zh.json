@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "siteName": "Cominde",
+    "title": "Cominde — 数字机构与软件工作室 | 开罗",
+    "description": "Cominde 是位于埃及开罗的设计与开发机构，打造产品、品牌与数字体验。合作伙伴包括 Fixer 与 Vezeeta。",
+    "keywords": "Cominde, 开罗数字机构, 埃及软件开发, Fixer, Vezeeta",
+    "pages": {
+      "about": {
+        "title": "关于 Cominde — 设计与工程",
+        "description": "了解 Cominde：总部位于开罗的全球设计与开发机构。",
+        "keywords": "关于 Cominde, 开罗设计机构"
+      },
+      "products": {
+        "title": "产品 — Cominde 打造的软件",
+        "description": "探索由 Cominde 设计与构建的软件产品。",
+        "keywords": "Cominde 产品, 软件工具"
+      },
+      "clients": {
+        "title": "客户 — Fixer、Vezeeta 与合作伙伴",
+        "description": "Cominde 案例，包括 Fixer 与 Vezeeta。",
+        "keywords": "Cominde 客户, Fixer, Vezeeta"
+      },
+      "contact": {
+        "title": "联系 Cominde — 启动项目",
+        "description": "联系 Cominde 开展设计或软件项目。hello@cominde.org",
+        "keywords": "联系 Cominde, 开罗数字机构"
+      },
+      "privacy": {
+        "title": "隐私政策 — Cominde",
+        "description": "Cominde 如何在 cominde.org 上收集、使用和保护信息，包括联系消息、统计与广告。",
+        "keywords": "Cominde 隐私政策, cominde.org 隐私"
+      }
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "products": "产品",
+    "clients": "客户",
+    "contact": "联系"
+  },
+  "footer": {
+    "tagline": "全球设计与开发机构。",
+    "rights": "保留所有权利。",
+    "email": "hello@cominde.org",
+    "privacy": "隐私"
+  },
+  "home": {
+    "brand": "Cominde",
+    "headline": "塑造科技的未来",
+    "subline": "全球设计与开发机构，打造经得起时间考验的产品。",
+    "cta": "开始合作",
+    "chapterAbout": "关于",
+    "chapterAboutBody": "我们与有雄心的团队合作，以清晰与匠心设计、构建并交付数字产品。",
+    "chapterProducts": "产品",
+    "chapterProductsBody": "我们自研自有的工具——面向速度、清晰与真实使用场景。",
+    "chapterClients": "客户",
+    "chapterClientsBody": "设计与工程并肩推进的合作案例。",
+    "chapterCta": "一起构建",
+    "chapterCtaBody": "告诉我们你在塑造什么。我们帮你交付。",
+    "viewProducts": "查看产品",
+    "viewClients": "查看客户",
+    "scrollHint": "滚动"
+  },
+  "about": {
+    "title": "关于 Cominde",
+    "lead": "我们是一家全球设计与开发机构。为重视匠心的团队塑造品牌、产品与系统。",
+    "body": "从早期概念到生产级软件，Cominde 将策略、设计与工程融为一体。我们的工作覆盖消费级应用、平台与品牌体验——始终追求清晰、性能与长期价值。",
+    "servicesTitle": "我们做什么",
+    "services": [
+      "产品设计与 UX",
+      "全栈开发",
+      "品牌系统",
+      "三维与动效体验",
+      "技术策略"
+    ]
+  },
+  "products": {
+    "title": "产品",
+    "lead": "我们设计、构建并拥有的软件。",
+    "empty": "产品即将推出。",
+    "visit": "访问",
+    "play": "Google Play",
+    "website": "官网",
+    "appStore": "App Store",
+    "appStoreComingSoon": "App Store — 即将推出",
+    "comingSoon": "即将推出"
+  },
+  "clients": {
+    "title": "客户",
+    "lead": "与你并肩交付的合作。",
+    "empty": "案例即将推出。",
+    "visit": "查看项目",
+    "play": "Google Play",
+    "website": "网站",
+    "appStore": "App Store",
+    "appStoreComingSoon": "App Store — 即将推出",
+    "internal": "内部项目"
+  },
+  "contact": {
+    "title": "联系",
+    "lead": "留下一些细节——我们会从 hello@cominde.org 回复。",
+    "name": "姓名",
+    "email": "邮箱",
+    "message": "留言",
+    "submit": "发送",
+    "sending": "发送中…",
+    "success": "已发送。我们会尽快联系你。",
+    "error": "出错了。请重试或发邮件至 hello@cominde.org。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lead": "本政策说明 Cominde 在 cominde.org 上收集哪些信息以及如何使用。",
+    "updated": "最近更新：2026年9月30日",
+    "sections": [
+      {
+        "heading": "我们是谁",
+        "body": "Cominde 是位于埃及开罗的设计与开发工作室。本网站为 https://cominde.org。隐私问题请发送至 hello@cominde.org。"
+      },
+      {
+        "heading": "我们收集的信息",
+        "body": "如果你使用联系表单，我们会保存姓名、邮箱、留言以及发送时所在页面的语言，以便回复。我们还会记录基础访问统计：浏览的页面、大致停留时间，以及点击产品或客户链接等操作。本网站不要求注册账号。"
+      },
+      {
+        "heading": "广告",
+        "body": "我们使用 Google AdSense 展示广告。Google 及其合作伙伴可能使用 Cookie，根据你对本站及其他网站的访问来投放和衡量广告。你可以在 https://adssettings.google.com 管理个性化广告，并在 https://policies.google.com/technologies/ads 了解 Google 如何使用数据。"
+      },
+      {
+        "heading": "我们如何使用",
+        "body": "联系信息仅用于回复你的询问。统计数据用于了解哪些页面对访客有帮助并改进网站。我们不出售个人信息。"
+      },
+      {
+        "heading": "与谁共享",
+        "body": "联系消息保存在数据库服务商（Supabase），并通过 Resend 发送邮件。网站托管在 Vercel。广告由 Google 提供。这些服务商仅为此处理数据。"
+      },
+      {
+        "heading": "你的选择",
+        "body": "你可以发邮件至 hello@cominde.org，询问我们保存了哪些联系信息或要求删除。你可以在浏览器中阻止或删除 Cookie，并在 Google 广告设置中关闭个性化广告。"
+      }
+    ]
+  },
+  "admin": {
+    "title": "管理",
+    "login": "登录",
+    "logout": "退出",
+    "products": "产品",
+    "clients": "客户",
+    "analytics": "分析",
+    "unauthorized": "无权访问。"
+  }
+}

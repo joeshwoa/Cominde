@@ -1,0 +1,8 @@
+_brand-reference
+.env*
+.supabase-db-password
+.vercel-token
+supabase/migrations/_replay*
+supabase/migrations/_full_replay.sql
+node_modules
+.next
