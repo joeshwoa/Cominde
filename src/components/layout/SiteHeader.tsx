@@ -19,6 +19,7 @@ const localeLabels: Record<Locale, string> = {
 
 export function SiteHeader() {
   const t = useTranslations("nav");
+  const td = useTranslations("detail");
   const locale = useLocale();
   const pathname = usePathname();
   const router = useRouter();
@@ -70,9 +71,10 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
+              aria-current={(link.href === "/" ? pathname === "/" : pathname.startsWith(link.href)) ? "page" : undefined}
               className={clsx(
                 "site-nav__link",
-                pathname === link.href && "is-active",
+                (link.href === "/" ? pathname === "/" : pathname.startsWith(link.href)) && "is-active",
               )}
             >
               {link.label}
@@ -82,7 +84,7 @@ export function SiteHeader() {
 
         <div className="site-header__actions">
           <label className="locale-select">
-            <span className="sr-only">Language</span>
+            <span className="sr-only">{td("language")}</span>
             <select
               value={locale}
               onChange={(e) => {

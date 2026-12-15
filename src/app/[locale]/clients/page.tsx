@@ -44,8 +44,7 @@ export default async function ClientsPage({
               <ClientMarqueeTiles
                 clients={clients}
                 locale={locale}
-                visitLabel={t("visit")}
-                internalLabel={t("internal")}
+                visitLabel={t("viewDetails")}
               />
             </InfiniteMarquee>
           </div>
