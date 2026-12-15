@@ -16,8 +16,9 @@ import {
  * with real facts by the Cominde team.
  */
 
-/** Apple App Store URL for aipt. Leave empty until the listing URL is known. */
-export const AIPT_APP_STORE_URL = process.env.NEXT_PUBLIC_AIPT_APP_STORE_URL || "";
+/** Apple App Store listing for aipt (override with NEXT_PUBLIC_AIPT_APP_STORE_URL). */
+export const AIPT_APP_STORE_URL = process.env.NEXT_PUBLIC_AIPT_APP_STORE_URL ||
+  "https://apps.apple.com/us/app/aipt-your-smart-coach/id6787019291";
 
 export type ShowcaseFeature = { title: string; body: string };
 export type ShowcaseStep = { label: string; title: string; body: string };
