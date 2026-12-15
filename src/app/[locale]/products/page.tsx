@@ -44,8 +44,7 @@ export default async function ProductsPage({
               <ProductMarqueeTiles
                 products={products}
                 locale={locale}
-                visitLabel={t("visit")}
-                comingSoonLabel={t("comingSoon")}
+                visitLabel={t("viewDetails")}
               />
             </InfiniteMarquee>
           </div>

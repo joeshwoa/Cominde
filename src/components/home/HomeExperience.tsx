@@ -187,8 +187,7 @@ export function HomeExperience({
                   <ProductMarqueeTiles
                     products={products}
                     locale={locale}
-                    visitLabel={tp("visit")}
-                    comingSoonLabel={tp("comingSoon")}
+                    visitLabel={tp("viewDetails")}
                   />
                 </InfiniteMarquee>
               </div>
@@ -223,8 +222,7 @@ export function HomeExperience({
                   <ClientMarqueeTiles
                     clients={clients}
                     locale={locale}
-                    visitLabel={tc("visit")}
-                    internalLabel={tc("internal")}
+                    visitLabel={tc("viewDetails")}
                   />
                 </InfiniteMarquee>
               </div>

@@ -84,7 +84,8 @@
     "website": "الموقع",
     "appStore": "App Store",
     "appStoreComingSoon": "App Store — قريباً",
-    "comingSoon": "قريباً"
+    "comingSoon": "قريباً",
+    "viewDetails": "عرض التفاصيل"
   },
   "clients": {
     "title": "العملاء",
@@ -95,7 +96,8 @@
     "website": "الموقع",
     "appStore": "App Store",
     "appStoreComingSoon": "App Store — قريباً",
-    "internal": "مشروع داخلي"
+    "internal": "مشروع داخلي",
+    "viewDetails": "عرض التفاصيل"
   },
   "contact": {
     "title": "تواصل",
@@ -147,5 +149,28 @@
     "clients": "العملاء",
     "analytics": "التحليلات",
     "unauthorized": "غير مصرح لك بالوصول."
+  },
+  "detail": {
+    "product": "منتج",
+    "backProducts": "كل المنتجات",
+    "backClients": "كل العملاء",
+    "features": "المميزات",
+    "timeline": "الجدول الزمني",
+    "gallery": "لقطات الشاشة",
+    "screenshot": "لقطة شاشة",
+    "getOnPlay": "حمّله من Google Play",
+    "getOnAppStore": "حمّله من App Store",
+    "appStoreSoon": "App Store — قريباً",
+    "visitWebsite": "زيارة الموقع",
+    "visit": "زيارة",
+    "ctaProductTitle": "تريد منتجاً مثل هذا؟",
+    "ctaClientTitle": "تريد نتائج مثل هذه؟",
+    "ctaBody": "أخبرنا عن فكرتك وسنصممها ونبنيها ونطلقها معك.",
+    "ctaButton": "ابدأ مشروعاً",
+    "notFoundTitle": "الصفحة غير موجودة",
+    "notFoundBody": "الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
+    "goHome": "العودة للرئيسية",
+    "skip": "انتقل إلى المحتوى",
+    "language": "اللغة"
   }
 }

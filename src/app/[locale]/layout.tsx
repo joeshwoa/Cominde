@@ -80,6 +80,7 @@ export default async function LocaleLayout({
 
   setRequestLocale(locale);
   const messages = await getMessages();
+  const skipLabel = (await getTranslations({ locale, namespace: "detail" }))("skip");
   const dir = isRtl(locale) ? "rtl" : "ltr";
 
   return (
@@ -96,8 +97,9 @@ export default async function LocaleLayout({
         <NextIntlClientProvider messages={messages}>
           <OrganizationJsonLd />
           <SmoothScroll>
+            <a href="#main" className="skip-link">{skipLabel}</a>
             <SiteHeader />
-            <main>{children}</main>
+            <main id="main" tabIndex={-1}>{children}</main>
             <SiteFooter />
           </SmoothScroll>
           <AnalyticsTracker />

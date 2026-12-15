@@ -84,7 +84,8 @@
     "website": "Site web",
     "appStore": "App Store",
     "appStoreComingSoon": "App Store — Bientôt",
-    "comingSoon": "Bientôt"
+    "comingSoon": "Bientôt",
+    "viewDetails": "Voir les détails"
   },
   "clients": {
     "title": "Clients",
@@ -95,7 +96,8 @@
     "website": "Site web",
     "appStore": "App Store",
     "appStoreComingSoon": "App Store — Bientôt",
-    "internal": "Projet interne"
+    "internal": "Projet interne",
+    "viewDetails": "Voir les détails"
   },
   "contact": {
     "title": "Contact",
@@ -147,5 +149,28 @@
     "clients": "Clients",
     "analytics": "Analytique",
     "unauthorized": "Accès non autorisé."
+  },
+  "detail": {
+    "product": "Produit",
+    "backProducts": "Tous les produits",
+    "backClients": "Tous les clients",
+    "features": "Fonctionnalités",
+    "timeline": "Chronologie",
+    "gallery": "Captures d'écran",
+    "screenshot": "capture d'écran",
+    "getOnPlay": "Disponible sur Google Play",
+    "getOnAppStore": "Télécharger sur l'App Store",
+    "appStoreSoon": "App Store — Bientôt",
+    "visitWebsite": "Visiter le site",
+    "visit": "Visiter",
+    "ctaProductTitle": "Un produit comme celui-ci ?",
+    "ctaClientTitle": "Des résultats comme ceux-ci ?",
+    "ctaBody": "Parlez-nous de votre idée : nous la concevons, la construisons et la livrons avec vous.",
+    "ctaButton": "Démarrer un projet",
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page demandée n'existe pas ou a été déplacée.",
+    "goHome": "Retour à l'accueil",
+    "skip": "Aller au contenu",
+    "language": "Langue"
   }
 }

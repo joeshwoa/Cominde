@@ -1,7 +1,8 @@
 import Image from "next/image";
+import { Link } from "@/i18n/navigation";
+import { detailLinks, getShowcase } from "@/lib/showcase";
 import {
   brandAssetUrl,
-  outboundLinks,
   pickI18n,
   type OutboundLink,
   type Product,
@@ -43,10 +44,10 @@ export function ProductCard({
 }) {
   const description = pickI18n(product.description_i18n, locale);
   const icon = brandAssetUrl(product.icon_path);
-  const links = outboundLinks(product);
+  const links = detailLinks(product, getShowcase(product.slug, "product"));
 
   return (
-    <article className="content-row">
+    <article className="content-row content-row--linked">
       <div className="content-row__icon">
         {icon ? (
           <Image
@@ -60,7 +61,11 @@ export function ProductCard({
         )}
       </div>
       <div className="content-row__body">
-        <h2>{product.name}</h2>
+        <h2>
+          <Link href={`/products/${product.slug}`} className="content-row__title-link">
+            {product.name}
+          </Link>
+        </h2>
         <p>{description}</p>
         {links.length > 0 ? (
           <div className="content-row__links">
